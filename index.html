@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Romantix — Histórias que Ficam no Coração</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div id="loader"><div class="heart">💕</div><p class="loader-text">Roman<span>tix</span></p></div>
+<nav id="navbar">
+  <a class="nav-logo" href="#">Roman<span>tix</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#filmes">Filmes</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<header class="hero">
+  <div class="hero-bg"></div>
+  <span class="petal">🌸</span><span class="petal">🌹</span><span class="petal">💮</span><span class="petal">🌸</span><span class="petal">🌺</span>
+  <div class="hero-content">
+    <div class="hero-hearts">♥ ♥ ♥</div>
+    <h1>Amor que<br><em>atravessa</em><br>o tempo</h1>
+    <div class="hero-rule"></div>
+    <p class="hero-sub">Os filmes de romance mais inesquecíveis já criados. Histórias que fazem o coração acelerar, os olhos lacrimejarem e a alma acreditar no amor.</p>
+    <a href="#filmes" class="hero-btn">♥ Descobrir os Filmes</a>
+  </div>
+</header>
+<div class="divider"><span>— Histórias de Amor Inesquecíveis —</span></div>
+<section id="filmes">
+  <div class="section-header"><h2>Filmes que <em>Emocionam</em></h2><p>Seis histórias de amor que definiram o gênero romântico no cinema</p></div>
+  <div class="grid">
+    <div class="card" onclick="openModal('La La Land')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/ylXCdC106IKiarftHkcacasaAcb.jpg" alt="La La Land" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 8.0</div></div><div class="card-body"><div class="card-score">♥♥♥♥♥</div><h3>La La Land</h3><p>Um músico e uma aspirante a atriz se apaixonam enquanto perseguem seus sonhos em Los Angeles.</p><p class="card-dir">Dir. Damien Chazelle, 2016</p></div></div>
+    <div class="card" onclick="openModal('Diário de uma Paixão')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/qom1SZSENdmHFNZBXbtLAGe08Ld.jpg" alt="Diário de uma Paixão" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 7.8</div></div><div class="card-body"><div class="card-score">♥♥♥♥♥</div><h3>Diário de uma Paixão</h3><p>Um amor que desafia classes sociais, tempo e doença. O romance mais choroso do cinema moderno.</p><p class="card-dir">Dir. Nick Cassavetes, 2004</p></div></div>
+    <div class="card" onclick="openModal('Titanic')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" alt="Titanic" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 7.9</div></div><div class="card-body"><div class="card-score">♥♥♥♥♥</div><h3>Titanic</h3><p>Jack e Rose se apaixonam a bordo do navio mais famoso da história. Uma história tão grande quanto o oceano.</p><p class="card-dir">Dir. James Cameron, 1997</p></div></div>
+    <div class="card" onclick="openModal('Antes do Amanhecer')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/aOGMfJTLiMOxNMpLHvhJME9dkth.jpg" alt="Antes do Amanhecer" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 8.1</div></div><div class="card-body"><div class="card-score">♥♥♥♥♥</div><h3>Antes do Amanhecer</h3><p>Um americano e uma francesa passam uma noite única em Viena. O romance mais inteligente do cinema.</p><p class="card-dir">Dir. Richard Linklater, 1995</p></div></div>
+    <div class="card" onclick="openModal('Carol')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/uJpVKjA2GKqxGFiYl6hMivxvuOC.jpg" alt="Carol" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 7.2</div></div><div class="card-body"><div class="card-score">♥♥♥♥</div><h3>Carol</h3><p>Nos anos 50, uma jovem fotógrafa se apaixona por uma mulher presa num casamento sem amor. Beleza rara.</p><p class="card-dir">Dir. Todd Haynes, 2015</p></div></div>
+    <div class="card" onclick="openModal('500 Dias com Ela')"><div class="card-img"><img src="https://image.tmdb.org/t/p/w500/6hLj8xb4p4pVNl2ow4zOEFOZwrG.jpg" alt="500 Dias com Ela" loading="lazy"/><div class="card-overlay"><div class="play-btn">▶</div></div><div class="card-heart">♥ 7.7</div></div><div class="card-body"><div class="card-score">♥♥♥♥</div><h3>500 Dias com Ela</h3><p>Isso não é uma história de amor. É uma história sobre amor — e sobre aprender a diferença entre os dois.</p><p class="card-dir">Dir. Marc Webb, 2009</p></div></div>
+  </div>
+</section>
+<section id="sobre">
+  <div class="sobre-inner">
+    <h2>O que é o <em>Romantix</em>?</h2>
+    <p>Romantix é um refúgio para os que acreditam que o amor é o tema mais rico e humano que o cinema já explorou. Aqui você encontra não apenas filmes bonitos, mas histórias que ensinam algo real sobre se conectar com o outro.</p>
+  </div>
+</section>
+<footer><p class="footer-logo">Roman<span>tix</span></p><p>Para os que acreditam no amor — © 2025 Romantix</p></footer>
+<div class="modal-bg" id="modalBg"><div class="modal"><div class="modal-head"><span id="modalTitle">Trailer</span><button onclick="closeModal()">✕</button></div><div class="modal-video"><iframe id="modalIframe" src="" allow="autoplay;encrypted-media;fullscreen" allowfullscreen title="Trailer"></iframe></div><div class="modal-warn" id="modalWarn"><span>💕</span><h3>Abra via GitHub Pages</h3><p>Trailers bloqueados via <code>file://</code>. Após o deploy funciona automaticamente.</p><a id="warnLink" href="#" target="_blank">♥ Ver no YouTube</a></div></div></div>
+<script src="script.js"></script>
+</body>
+</html>
